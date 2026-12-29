@@ -1,0 +1,88 @@
+WORKORA TASK KIT
+Bioinformatics - Task 6 of 7: Gene Expression Analysis
+============================================================================
+
+WHAT THIS TASK IS ABOUT
+-----------------------
+You will compare made-up gene expression in three control and three treated
+samples: work out the log2 fold change of 500 genes, test each one, adjust
+the p-values for running 500 tests, draw a volcano plot and list the genes
+that go up and down most. The notebook works one gene by hand and checks
+your lists against an answer key.
+
+IN THIS KIT
+-----------
+- START-HERE.txt
+    This guide. Read it first.
+- 1-expression-guide.pdf
+    Log2 fold change, the t-test and the Benjamini-Hochberg method explained
+    with worked examples, how to read a volcano plot, the steps with code,
+    the numbers to expect and common problems.
+- 2-expression-starter.ipynb
+    A Python notebook that loads and checks the data, works one gene by
+    hand, and gives you the frame for the tests, the adjustment, the volcano
+    plot and the lists, with a check against the answer key.
+- bio_gene_expression_v1.csv
+    The data: made-up expression values for 500 genes in three control and
+    three treated samples. Not real experiment data.
+
+HOW TO WORK THROUGH IT
+----------------------
+1.  Read 1-expression-guide.pdf, especially "Why one test is not enough".
+2.  Open 2-expression-starter.ipynb in Colab, upload
+    bio_gene_expression_v1.csv, then Runtime, Run all.
+3.  Check the worked example for SYNG0001 against the numbers in the guide.
+4.  Fill in the fold change and the p-values for all 500 genes, then the
+    adjusted p-values.
+5.  Run the volcano plot and the two top 10 lists; save the lists as CSV
+    files.
+6.  Run the check cell until both lists show OK.
+7.  Explain in a text cell why adjusting p-values matters, using your own
+    numbers.
+
+WHAT TO HAND IN
+---------------
+- A Colab notebook or GitHub repository link with your code, the volcano
+  plot, the two gene lists and your explanation.
+- Before you submit a link, set its sharing to "Anyone with the link can
+  view" and open it in a private (incognito) window. If it asks you to sign
+  in or request access, the reviewer cannot open it either: change the
+  sharing first.
+
+QUICK CHECK BEFORE YOU SUBMIT
+-----------------------------
+[ ] The check cell shows OK for the up and the down list.
+[ ] The volcano plot has labelled axes and the dashed cut-off lines.
+[ ] Your explanation compares the counts before and after adjustment.
+[ ] The data is described as made up.
+[ ] The notebook link opens for anyone with the link.
+
+TRUSTED PLACES TO LOOK THINGS UP
+--------------------------------
+- Google Colab
+    https://colab.research.google.com/
+    Run Python notebooks in your browser for free. Upload the .ipynb file
+    and the data file.
+- SciPy: ttest_ind
+    https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_ind.html
+    The two-sample t-test, including the axis and equal_var options.
+- statsmodels: multipletests
+    https://www.statsmodels.org/stable/generated/statsmodels.stats.multitest.multipletests.html
+    Adjusting p-values for many tests; method fdr_bh is Benjamini-Hochberg.
+- pandas user guide
+    https://pandas.pydata.org/docs/user_guide/index.html
+    Filtering rows, value_counts, crosstab and grouping, with examples.
+
+PLEASE NOTE
+-----------
+- The practice data in this kit is made up. It describes no real person and
+  is for learning only.
+- The notebook runs in Google Colab or Jupyter. In Colab: Upload notebook
+  (on the start page, or File, then Upload notebook); open the Files panel
+  (the folder in the left-hand bar), add the data file, and only then choose
+  Runtime, Run all.
+
+----------------------------------------------------------------------------
+Workora made these files for internship practice. The people, patients,
+companies and events in them are made up. You may keep your finished work in
+your portfolio.
