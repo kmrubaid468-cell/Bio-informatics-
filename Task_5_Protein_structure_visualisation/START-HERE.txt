@@ -1,0 +1,92 @@
+WORKORA TASK KIT
+Bioinformatics - Task 5 of 7: Protein Structure Visualisation
+============================================================================
+
+WHAT THIS TASK IS ABOUT
+-----------------------
+You will open a protein structure with a bound drug, such as 1HSG (HIV
+protease with indinavir), in PyMOL, ChimeraX or the Mol* viewer, and make
+two clear images: the whole protein with its helices and sheets, and the
+binding site with the main amino acids labelled. A PyMOL script in this kit
+makes both images for 1HSG.
+
+IN THIS KIT
+-----------
+- START-HERE.txt
+    This guide. Read it first.
+- 1-structure-guide.pdf
+    What a PDB entry holds, the two suggested structures, the Mol* and PyMOL
+    routes step by step, how to write a caption, the amino acids you should
+    find, and common problems.
+- 2-figure-page-template.docx
+    A figure page: structure details, both images with captions, and a table
+    of the amino acids that touch the drug.
+- 3-binding-site.pml
+    A PyMOL script (type @3-binding-site.pml in PyMOL) that fetches 1HSG and
+    saves both images; change two words to use 1M17 instead.
+
+HOW TO WORK THROUGH IT
+----------------------
+1.  Read 1-structure-guide.pdf, especially "Which amino acids touch the
+    drug".
+2.  Choose 1HSG or 1M17 (or another structure with a drug) and check its
+    details on rcsb.org.
+3.  Open it in Mol* (no installation) or in PyMOL with 3-binding-site.pml.
+4.  Make image 1: the whole protein as a cartoon, coloured by helices and
+    sheets.
+5.  Make image 2: the drug and the amino acids within 4 angstrom of it, with
+    the main ones labelled.
+6.  Write a caption for each image and fill in the table in
+    2-figure-page-template.docx.
+7.  Compare your amino acids with the checks in the guide, then share your
+    document.
+
+WHAT TO HAND IN
+---------------
+- A Google Docs or PDF link (view access) with the PDB ID, both images, a
+  caption under each and the list of labelled amino acids.
+- Before you submit a link, set its sharing to "Anyone with the link can
+  view" and open it in a private (incognito) window. If it asks you to sign
+  in or request access, the reviewer cannot open it either: change the
+  sharing first.
+
+QUICK CHECK BEFORE YOU SUBMIT
+-----------------------------
+[ ] Both images are sharp and readable when printed.
+[ ] The drug is in a colour that stands out from the protein.
+[ ] Your labelled amino acids include the closest ones listed in the guide.
+[ ] Each caption says what is shown, how it is drawn and why it matters.
+[ ] Your document link opens for anyone with the link.
+
+TRUSTED PLACES TO LOOK THINGS UP
+--------------------------------
+- RCSB Protein Data Bank
+    https://www.rcsb.org/
+    3D structures with their method, resolution and a viewer that runs in
+    the browser.
+- Mol* viewer
+    https://molstar.org/
+    The free 3D viewer used on rcsb.org. Works in the browser; nothing to
+    install.
+- PyMOL
+    https://pymol.org/
+    Molecular graphics program; see the site for the educational licence.
+- UCSF ChimeraX
+    https://www.cgl.ucsf.edu/chimerax/
+    Molecular graphics program, free for academic, government, nonprofit and
+    personal use.
+- PDB-101 (RCSB education portal)
+    https://pdb101.rcsb.org/
+    Short, illustrated explanations of famous proteins and how structures
+    are measured.
+
+PLEASE NOTE
+-----------
+- 1HSG and 1M17 are real structures from the Protein Data Bank, free to use.
+  The counts of amino acids in the guide were worked out from their
+  coordinates with a 4 angstrom cut-off.
+
+----------------------------------------------------------------------------
+Workora made these files for internship practice. The people, patients,
+companies and events in them are made up. You may keep your finished work in
+your portfolio.
