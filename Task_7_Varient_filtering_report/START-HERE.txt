@@ -1,0 +1,90 @@
+WORKORA TASK KIT
+Bioinformatics - Task 7 of 7: Variant Filtering Report
+============================================================================
+
+WHAT THIS TASK IS ABOUT
+-----------------------
+You will filter a made-up list of 400 DNA variant calls by quality, count
+the rest by type and by effect, find the genes with the most
+protein-changing variants and write a one-page report. The data describes no
+real person, and the report must say clearly that it is not for medical use.
+
+IN THIS KIT
+-----------
+- START-HERE.txt
+    This guide. Read it first.
+- 1-variant-guide.pdf
+    Where variant calls come from, each column and each effect in plain
+    words, the filter and counts step by step, how to write the one-page
+    report, the numbers to expect and common problems.
+- 2-variant-starter.ipynb
+    A Python notebook that loads the data, applies the quality filter as a
+    worked example, and gives you the frame for the counts and the gene
+    chart, with a check of your counts.
+- 3-variant-report-template.docx
+    A one-page report template with the made-up data statement already in
+    place.
+- bio_variants_v1.csv
+    The data: 400 made-up variant calls on fictional genes, some of low
+    quality. They describe no real person.
+
+HOW TO WORK THROUGH IT
+----------------------
+1.  Read 1-variant-guide.pdf, especially the tables of columns and effects.
+2.  Open 2-variant-starter.ipynb in Colab, upload bio_variants_v1.csv, then
+    Runtime, Run all.
+3.  Describe each column in your own words in the first text cell.
+4.  Check the worked filter: how many calls were removed for each reason,
+    and how many are kept.
+5.  Count the kept calls by type and by effect, and find the genes with the
+    most missense or nonsense calls.
+6.  Draw the gene chart and run the check cell until every count shows OK.
+7.  Write the one-page report in 3-variant-report-template.docx and save it
+    as PDF or Google Docs.
+
+WHAT TO HAND IN
+---------------
+- A Colab notebook or GitHub repository link with your code and charts, plus
+  your one-page report as a PDF or Google Docs link.
+- Before you submit a link, set its sharing to "Anyone with the link can
+  view" and open it in a private (incognito) window. If it asks you to sign
+  in or request access, the reviewer cannot open it either: change the
+  sharing first.
+
+QUICK CHECK BEFORE YOU SUBMIT
+-----------------------------
+[ ] Removed calls are counted once, even when they fail both tests.
+[ ] Calls exactly on the cut-offs (quality 30, depth 10) are kept.
+[ ] The report says the data is made up and not for medical decisions.
+[ ] Each finding in the report has a number.
+[ ] Both links open for anyone with the link.
+
+TRUSTED PLACES TO LOOK THINGS UP
+--------------------------------
+- Google Colab
+    https://colab.research.google.com/
+    Run Python notebooks in your browser for free. Upload the .ipynb file
+    and the data file.
+- pandas user guide
+    https://pandas.pydata.org/docs/user_guide/index.html
+    Filtering rows, value_counts, crosstab and grouping, with examples.
+- Ensembl: variant consequences
+    https://www.ensembl.org/info/genome/variation/prediction/predicted_data.html
+    The standard names for variant effects (missense, frameshift and others)
+    with pictures.
+
+PLEASE NOTE
+-----------
+- The practice data in this kit is made up. It describes no real person and
+  is for learning only.
+- This is a learning exercise. Nothing in it is medical advice or fit for
+  medical decisions.
+- The notebook runs in Google Colab or Jupyter. In Colab: Upload notebook
+  (on the start page, or File, then Upload notebook); open the Files panel
+  (the folder in the left-hand bar), add the data file, and only then choose
+  Runtime, Run all.
+
+----------------------------------------------------------------------------
+Workora made these files for internship practice. The people, patients,
+companies and events in them are made up. You may keep your finished work in
+your portfolio.
